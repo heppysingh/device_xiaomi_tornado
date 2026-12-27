@@ -352,6 +352,18 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml \
     frameworks/native/data/etc/android.hardware.wifi.direct.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.direct.xml
 
+# Recovery
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/recovery/root/vendor/firmware,$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware) \
+    $(DEVICE_PATH)/recovery/root/lib/modules/focaltech_spi.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/focaltech_spi.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/lct_tp.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/lct_tp.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/modules.load.touch:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/modules.load.touch \
+    $(DEVICE_PATH)/recovery/root/lib/modules/mtk-afe-external.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/mtk-afe-external.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/nt36528a_spi.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/nt36528a_spi.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/scp.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/scp.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/td4160_spi.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/td4160_spi.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/xiaomi_tp.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/xiaomi_tp.ko
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/tornado/tornado-vendor.mk)
 

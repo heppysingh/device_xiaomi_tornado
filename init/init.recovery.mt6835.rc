@@ -3,3 +3,14 @@ on init
     setprop sys.usb.configfs 1
 
     setprop sys.usb.controller "11201000.usb0"
+
+
+on boot
+     start load-touch-modules
+
+service load-touch-modules /system/bin/modprobe --all=/lib/modules/modules.load.touch --dirname=/lib/modules
+    class core
+    user root
+    group root
+    oneshot
+    seclabel u:r:recovery:s0
