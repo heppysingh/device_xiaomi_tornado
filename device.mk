@@ -357,7 +357,10 @@ PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(DEVICE_PATH)/recovery/root/vendor/firmware,$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware) \
     $(DEVICE_PATH)/recovery/root/lib/modules/focaltech_spi.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/focaltech_spi.ko \
     $(DEVICE_PATH)/recovery/root/lib/modules/lct_tp.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/lct_tp.ko \
+    $(DEVICE_PATH)/recovery/root/lib/modules/modules.alias:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/modules.alias \
+    $(DEVICE_PATH)/recovery/root/lib/modules/modules.dep:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/modules.dep \
     $(DEVICE_PATH)/recovery/root/lib/modules/modules.load.touch:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/modules.load.touch \
+    $(DEVICE_PATH)/recovery/root/lib/modules/modules.softdep:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/modules.softdep \
     $(DEVICE_PATH)/recovery/root/lib/modules/mtk-afe-external.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/mtk-afe-external.ko \
     $(DEVICE_PATH)/recovery/root/lib/modules/nt36528a_spi.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/nt36528a_spi.ko \
     $(DEVICE_PATH)/recovery/root/lib/modules/scp.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/scp.ko \
